@@ -33,8 +33,8 @@ Ahora tienes:
 
 ### Paso 4 — Crea tu branch de trabajo
 ```bash
-# Formato: feat/tarea-X.Y-tunombre
-git checkout -b feat/tarea-1.1-juanperez
+# Formato: harness-demo-(tu-nombre)
+git checkout -b harness-demo-juanperez
 ```
 
 ### Paso 5 — Trabaja en tu tarea
@@ -438,7 +438,7 @@ Debes entregar **2 Pull Requests**:
 ### PR 1 — Código (hacia `main`)
 | Campo | Valor |
 |-------|-------|
-| **Branch** | `feat/tarea-X.Y-tunombre` |
+| **Branch** | `harness-demo-(tu-nombre)` |
 | **PR title** | `[Tarea X.Y] Descripción corta` |
 | **PR body** | Qué hiciste, screenshots, archivos tocados |
 | **Target** | `altacrest/ai_harness_demo` → `main` |
